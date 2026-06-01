@@ -16,15 +16,14 @@ Still early in the journey, but building consistently.
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshxd2006&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshxd2006&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harshxd2006&theme=tokyonight&hide_border=true)
-
----
+📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshxd2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="420"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshxd2006&layout=compact&theme=tokyonight&hide_border=true" width="300"/>
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=harshxd2006&theme=tokyonight&hide_border=true" width="420"/>
+</p>
 
 ### 🔗 Connect with Me
 
