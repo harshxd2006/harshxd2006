@@ -2,7 +2,7 @@
 
 
 
-I'm Harsh, a second-year Engineering Physics student at NIT Hamirpur. Honestly, I've always been more interested in building things than just studying them — so most of my time goes into projects, hackathons, and figuring out how stuff actually works under the hood.
+I'm Harsh, a third-year Engineering Physics student at NIT Hamirpur. Honestly, I've always been more interested in building things than just studying them — so most of my time goes into projects, hackathons, and figuring out how stuff actually works under the hood.
 
 I had been working on CreditFlow — an AI-based credit scoring platform for people in India who don't have a traditional credit history. Still incomplete, but got it to the Top 20 at INNOVFEST 2026 out of 850+ teams, which was a good enough push to keep going with it.
 
